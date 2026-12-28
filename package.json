@@ -1,0 +1,55 @@
+{
+  "name": "pi-claude-router",
+  "version": "1.0.0",
+  "description": "Complexity router for Claude in Pi (Sonnet 5.6 / Opus 5.6) with prompt-cache preservation",
+  "author": "Anibal Ladera (@laderalibre)",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/laderalibre/pi-claude-router.git"
+  },
+  "homepage": "https://github.com/laderalibre/pi-claude-router#readme",
+  "bugs": {
+    "url": "https://github.com/laderalibre/pi-claude-router/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "anthropic",
+    "claude",
+    "claude-sonnet",
+    "claude-opus",
+    "router"
+  ],
+  "files": [
+    "extensions/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/claude-router.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-ai": {
+      "optional": true
+    },
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  }
+}
